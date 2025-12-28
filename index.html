@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Mental Wellness Support Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <img src="image.png" alt="Student Mental Wellness Logo" class="logo">
+        <h1>Student Mental Wellness Support Portal</h1><br><br>
+        <p>A Government Initiative for Student Well-Being</p>
+    </header>
+
+    <section>
+        <h2>Daily Positive Thought</h2>
+        <p id="quoteText"></p>
+    </section>
+
+    <!-- Get Started Section -->
+    <section>
+        <h2>Get Started</h2>
+        <p>Select an option to begin your mental wellness journey:</p>
+        <div class="get-started-cards">
+            <a href="selfcheck.html" class="card">
+                <i class="fa-solid fa-brain fa-2x"></i>
+                <h3>Stress Self-Check</h3>
+                <p>Quick AI-based assessment to check your stress levels.</p>
+            </a>
+
+            <a href="resources.html" class="card">
+                <i class="fa-solid fa-book fa-2x"></i>
+                <h3>Support Resources</h3>
+                <p>Access trusted guides, articles, and helplines for mental wellness.</p>
+            </a>
+
+            <a href="help.html" class="card">
+                <i class="fa-solid fa-headset fa-2x"></i>
+                <h3>Request Support</h3>
+                <p>Submit a confidential request for guidance from mental health professionals.</p>
+            </a>
+
+            <a href="admin.html" class="card">
+                <i class="fa-solid fa-chart-line fa-2x"></i>
+                <h3>Admin Dashboard</h3>
+                <p>For administrators to monitor trends and provide early interventions.</p>
+            </a>
+        </div>
+    </section>
+    <section>
+        <h2>How Are You Feeling Today?</h2>
+        <p>Move the slider to reflect your current mood.</p>
+
+        <input type="range" min="1" max="5" value="3" id="moodSlider" oninput="updateMood()">
+
+        <p id="moodText">🙂 Feeling Okay</p>
+    </section>
+    <section>
+        <h2>Take a Calm Breathing Break</h2>
+        <p>Follow the circle and breathe slowly to relax your mind.</p>
+
+        <div id="breathingCircle">Breathe In</div>
+        <button onclick="startBreathing()">Start Breathing</button>
+    </section>
+    <section>
+        <h2>Did You Know?</h2>
+        <p>
+            According to recent studies, nearly <strong>1 in 3 college students</strong>
+            experience significant stress during academic life.
+            Early identification and timely support can reduce long-term mental health risks
+            and improve academic performance.
+        </p>
+    </section>
+    <!-- About the Portal -->
+    <section>
+        <h2>Why This Portal?</h2>
+        <p>
+            Many college students experience stress, anxiety, and academic pressure,
+            but often lack timely and accessible mental health support.
+            Early identification and guidance can prevent long-term emotional and academic impact.
+        </p>
+    </section>
+
+    <section>
+        <h2>Our Solution</h2>
+        <p>
+            This portal provides a privacy-first digital platform that uses
+            AI-assisted analysis to help students assess stress levels,
+            access reliable mental health resources, and request early support confidentially.
+        </p>
+    </section>
+
+    <section>
+        <h2>Key Features</h2>
+        <ul>
+            <li>AI-based stress self-check assessment</li>
+            <li>Confidential and privacy-first support requests</li>
+            <li>Government-approved mental health resources</li>
+            <li>Early risk detection and intervention workflow</li>
+            <li>Administrative dashboard for trend monitoring</li>
+        </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Student Mental Wellness Initiative | Prototype Version</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

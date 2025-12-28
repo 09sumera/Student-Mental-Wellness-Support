@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Support</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Request Confidential Support</h1>
+        <p>Your privacy is respected. Reach out for help without hesitation.</p>
+    </header>
+
+    <section>
+        <form onsubmit="submitRequest(event)">
+
+            <label>Name (Optional)</label><br>
+            <input type="text" placeholder="Enter your name"><br><br>
+
+            <label>College / University</label><br>
+            <input type="text" required><br><br>
+
+            <label>Type of Concern</label><br>
+            <select required>
+                <option value="">Select</option>
+                <option>Academic Stress</option>
+                <option>Anxiety</option>
+                <option>Depression</option>
+                <option>Personal Issues</option>
+                <option>Other</option>
+            </select><br><br>
+
+            <label>Describe Your Concern</label><br>
+            <textarea rows="4" required></textarea><br><br>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+    </section>
+
+    <section>
+        <p id="confirmation"></p>
+    </section>
+
+    <section>
+        <a href="index.html">Back to Home</a>
+    </section>
+
+    <footer>
+        <p>© 2025 Student Mental Wellness Initiative | Prototype Version</p>
+    </footer>
+
+    <script>
+        function submitRequest(event) {
+            event.preventDefault();
+            document.getElementById("confirmation").innerText =
+                "Your request has been securely submitted. A support representative will reach out soon.";
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stress Self Check</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Stress Self-Check</h1>
+        <p>Answer a few questions to understand your current stress level</p>
+    </header>
+
+    <!-- Self Check Section -->
+    <section>
+        <h2>Self Assessment</h2>
+
+        <form id="selfCheckForm">
+
+            <label>1. How often do you feel overwhelmed?</label>
+            <select required>
+                <option value="">Select</option>
+                <option value="1">Never</option>
+                <option value="2">Sometimes</option>
+                <option value="3">Often</option>
+                <option value="4">Always</option>
+            </select>
+
+            <br><br>
+
+            <label>2. How well are you sleeping recently?</label>
+            <select required>
+                <option value="">Select</option>
+                <option value="1">Very well</option>
+                <option value="2">Okay</option>
+                <option value="3">Poorly</option>
+                <option value="4">Very poorly</option>
+            </select>
+
+            <br><br>
+
+            <label>3. Do you find it hard to concentrate on studies?</label>
+            <select required>
+                <option value="">Select</option>
+                <option value="1">No</option>
+                <option value="2">Sometimes</option>
+                <option value="3">Often</option>
+                <option value="4">Always</option>
+            </select>
+
+            <br><br>
+
+            <label>4. How supported do you feel emotionally?</label>
+            <select required>
+                <option value="">Select</option>
+                <option value="1">Very supported</option>
+                <option value="2">Somewhat supported</option>
+                <option value="3">Not supported</option>
+            </select>
+
+            <!-- Buttons -->
+            <div class="button-group">
+                <button type="reset">Reset</button>
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+
+        <!-- Result -->
+        <div id="result"></div>
+        <div id="advice"></div>
+
+        <!-- Back to Home -->
+        <div class="button-group">
+            <a href="index.html">Back to Home</a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Student Mental Wellness Initiative</p>
+    </footer>
+
+    <!-- Script -->
+    <script>
+        document.getElementById("selfCheckForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const selects = document.querySelectorAll("select");
+            let score = 0;
+
+            selects.forEach(select => {
+                score += Number(select.value);
+            });
+
+            let resultText = "";
+            let adviceText = "";
+
+            if (score <= 6) {
+                resultText = "Low Stress Level";
+                adviceText = "You seem to be managing stress well. Maintain healthy habits and balance.";
+            } else if (score <= 10) {
+                resultText = "Moderate Stress Level";
+                adviceText = "You may be experiencing some stress. Consider relaxation techniques and time management.";
+            } else {
+                resultText = "High Stress Level";
+                adviceText = "You appear to be under high stress. We recommend reaching out for professional or peer support.";
+            }
+
+            document.getElementById("result").innerText = resultText;
+            document.getElementById("advice").innerText = adviceText;
+        });
+    </script>
+
+</body>
+
+</html>
